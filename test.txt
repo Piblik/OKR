@@ -1,7 +1,10 @@
 Hello World!
 HelloWorld!
 Hello World!
+<<<<<<< HEAD
 lll
 lllll
 ll
+=======
+>>>>>>> 4869526 (New Change)
 lll
