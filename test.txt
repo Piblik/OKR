@@ -1,16 +1,1 @@
-Hello World!
-HelloWorld!
-Hello World!
-<<<<<<< HEAD
-lll
-lllll
-ll
-<<<<<<< HEAD
-=======
->>>>>>> 4869526 (New Change)
-lll
-=======
-lll
-ll
-ll
->>>>>>> dev
+1
